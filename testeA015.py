@@ -4,4 +4,5 @@ while True:
     if n == 999:
         break
     soma += n
-print('A soma foi {}.'.format(soma))
+# Antes: print('A soma foi {}.'.format(soma))
+print(f'A soma foi {soma}.')
